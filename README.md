@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Hola, soy Jaume
 
-<!--
-**jvilardellp/jvilardellp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Desarrollador de apps personales y videojuegos retro 2D
+> Construyendo cosas simples, útiles y bien hechas.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mí
+
+- 🧠 Aprendiendo: ZIG
+- 🛠️ Stack: ASM y C
+- 🌍 Ubicación: BCN
+- 🎯 Enfocado en: En videojuegos 2D y sistema embebidos (MSP432)
+
+---
+
+## 🧩 Proyectos destacados
+
+- 🔹 [Nombre del proyecto](link) — breve descripción   
+
+---
+
+## 📫 Conecta conmigo
+
+[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jvilardellp)
+
+---
+
+## ⚡ Extra
+
+```bash
+> code. learn. build. repeat.
